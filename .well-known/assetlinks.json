@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mohammedasfa.neurospine",
+      "sha256_cert_fingerprints": [
+        "49:04:6A:DB:44:60:40:6C:1D:0F:AA:45:34:21:22:88:6A:2B:8D:CC:AD:26:A5:AA:C1:55:07:A8:13:16:2E:A9"
+      ]
+    }
+  }
+]
